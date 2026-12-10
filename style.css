@@ -838,6 +838,12 @@ p {
     margin-bottom: var(--spacing-md);
 }
 
+.service-example {
+    color: var(--color-teal-dark);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
 .service-features {
     padding-top: var(--spacing-md);
     border-top: 1px solid var(--color-gray-200);
