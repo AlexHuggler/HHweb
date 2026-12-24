@@ -1,293 +1,136 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Huggler Holdings LLC - Building cutting-edge digital solutions that empower businesses and consumers through innovative mobile applications and enterprise software.">
-    <meta name="keywords" content="Huggler Holdings, software development, mobile applications, enterprise solutions, Texas software company">
-    <meta name="author" content="Huggler Holdings LLC">
-    <title>Huggler Holdings LLC | Innovative Digital Solutions</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Huggler Holdings | Apps and software, made in Dallas</title>
+  <meta name="description" content="Huggler Holdings LLC is a software company in Dallas, Texas. We make Tech Teleprompter and FieldPad for iPhone, and we build software for other businesses.">
+  <link rel="canonical" href="https://hugglerholdings.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hugglerholdings.com/">
+  <meta property="og:title" content="Huggler Holdings">
+  <meta property="og:description" content="Software worth holding on to. Apps and business software, made in Dallas.">
+  <meta property="og:image" content="https://hugglerholdings.com/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A little man built from blocks hugs two big phones.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffb13b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/rubik.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Huggler Holdings LLC",
+    "url": "https://hugglerholdings.com/",
+    "logo": "https://hugglerholdings.com/apple-touch-icon.png",
+    "email": "Contact@hugglerholdings.com",
+    "telephone": "+1-214-814-0249",
+    "address": { "@type": "PostalAddress", "addressLocality": "Dallas", "addressRegion": "TX", "addressCountry": "US" }
+  }
+  </script>
 </head>
 <body>
-    <!-- Header -->
-    <header class="header" id="header">
-        <div class="container header-container">
-            <a href="#home" class="logo">
-                <span class="logo-icon">H</span>
-                <span class="logo-text">Huggler Holdings</span>
-            </a>
-            <nav class="nav" id="nav">
-                <ul class="nav-list">
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#services" class="nav-link">Services</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </nav>
-            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu">
-                <span class="hamburger"></span>
-            </button>
-        </div>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-bg parallax" data-speed="0.5"></div>
-        <div class="hero-overlay"></div>
-        <!-- Geometric Decorations -->
-        <div class="geo-decoration geo-top-right">
-            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M100 10L180 60V140L100 190L20 140V60L100 10Z" stroke="currentColor" stroke-width="0.5"/>
-                <path d="M100 30L160 70V130L100 170L40 130V70L100 30Z" stroke="currentColor" stroke-width="0.5"/>
-                <path d="M100 50L140 80V120L100 150L60 120V80L100 50Z" stroke="currentColor" stroke-width="0.5"/>
-                <line x1="100" y1="10" x2="100" y2="190" stroke="currentColor" stroke-width="0.3"/>
-                <line x1="20" y1="100" x2="180" y2="100" stroke="currentColor" stroke-width="0.3"/>
-            </svg>
-        </div>
-        <div class="geo-decoration geo-bottom-left">
-            <svg viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <polygon points="75,10 140,45 140,105 75,140 10,105 10,45" stroke="currentColor" stroke-width="0.5" fill="none"/>
-                <polygon points="75,30 120,55 120,95 75,120 30,95 30,55" stroke="currentColor" stroke-width="0.5" fill="none"/>
-                <circle cx="75" cy="75" r="20" stroke="currentColor" stroke-width="0.5" fill="none"/>
-            </svg>
-        </div>
-        <div class="container hero-content">
-            <div class="hero-badge fade-in">
-                <span class="badge-dot"></span>
-                Texas-Based Software Company
-            </div>
-            <h1 class="hero-title fade-in">Huggler Holdings</h1>
-            <h2 class="hero-subtitle fade-in">Shaping the Future Through Innovation</h2>
-            <p class="hero-description fade-in">
-                Building cutting-edge digital solutions that empower businesses and consumers
-                through strategic vision and technical excellence.
-            </p>
-            <div class="hero-cta fade-in">
-                <a href="#services" class="btn btn-primary">Explore Our Services</a>
-                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <span class="scroll-arrow"></span>
-        </div>
+  <header class="bar">
+    <a class="brand" href="#home"><img src="favicon.svg" width="34" height="34" alt="">Huggler Holdings</a>
+    <nav aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a class="always" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="top" id="home">
+      <div class="words">
+        <h1>Software worth holding on to.</h1>
+        <p>Huggler Holdings is a software company in Dallas, Texas. We make our own iPhone apps and build software for other businesses.</p>
+        <a class="btn" href="#apps">See our apps</a>
+      </div>
+      <picture id="hug">
+        <source media="(prefers-reduced-motion: reduce)" srcset="img/hug-480.webp 480w, img/hug-720.webp 720w, img/hug-960.webp 960w, img/hug-1300.webp 1300w" sizes="(min-width: 900px) 50vw, min(100vw, 560px)">
+        <img src="img/hold-720.webp" srcset="img/hold-480.webp 480w, img/hold-720.webp 720w, img/hold-960.webp 960w, img/hold-1300.webp 1300w" sizes="(min-width: 900px) 50vw, min(100vw, 560px)" width="1300" height="1425" fetchpriority="high" alt="A little man built from blocks hugs two big phones. One runs Tech Teleprompter and the other runs FieldPad.">
+      </picture>
     </section>
 
-    <!-- About Section -->
-    <section class="about section" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label slide-up">Who We Are</span>
-                <h2 class="section-title slide-up">About Huggler Holdings LLC</h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-content slide-up">
-                    <p class="about-lead">
-                        At Huggler Holdings LLC, we are dedicated to developing cutting-edge digital solutions
-                        that empower businesses and consumers alike.
-                    </p>
-                    <p>
-                        Our mission is to provide services that reduce friction for businesses and consumers
-                        through a combination of strategic vision and technical excellence. We deliver products
-                        of the highest quality that give users a better quality of life and more time to spend
-                        on what matters most to them.
-                    </p>
-                    <p>
-                        Founded with a commitment to innovation and integrity, Huggler Holdings LLC brings
-                        together experienced professionals who share a passion for creating technology that
-                        makes a meaningful difference. Our team combines deep technical expertise with a
-                        user-centric approach, ensuring every solution we develop is both powerful and intuitive.
-                    </p>
-                </div>
-            </div>
+    <section class="apps" id="apps" aria-label="Our apps">
+      <article class="film">
+        <div class="words">
+          <img class="icon" src="img/icon-tech-teleprompter.webp" width="72" height="72" alt="">
+          <h2>Tech Teleprompter</h2>
+          <p>Read your script while you film. The words scroll just under the lens, and they never show in the video.</p>
+          <p class="links">
+            <a class="btn" href="https://apps.apple.com/app/apple-store/id6832159361?pt=128493481&amp;ct=hugglerholdings-home&amp;mt=8">View on the App Store<span class="sr">: Tech Teleprompter</span></a>
+            <a href="https://techteleprompter.com/">techteleprompter.com</a>
+          </p>
         </div>
+        <img class="who" src="img/film-1000.webp" srcset="img/film-560.webp 560w, img/film-1000.webp 1000w" sizes="(min-width: 800px) 42vw, 92vw" width="1000" height="1009" loading="lazy" alt="A woman built from blocks waves, with one arm around a phone running Tech Teleprompter.">
+      </article>
+      <article class="field">
+        <div class="words">
+          <img class="icon" src="img/icon-fieldpad.webp" width="72" height="72" alt="">
+          <h2>FieldPad: HVAC Service Pro</h2>
+          <p>For HVAC techs who work solo. Customers, jobs, estimates, invoices and refrigerant records stay on one iPhone, even without a signal.</p>
+          <p class="links">
+            <a class="btn" href="https://apps.apple.com/app/id6758357329">View on the App Store<span class="sr">: FieldPad</span></a>
+            <a href="https://fieldpadpro.com/">fieldpadpro.com</a>
+          </p>
+        </div>
+        <img class="who" src="img/field-1000.webp" srcset="img/field-560.webp 560w, img/field-1000.webp 1000w" sizes="(min-width: 800px) 42vw, 92vw" width="1000" height="1020" loading="lazy" alt="A technician built from blocks holds up a wrench, with one arm around a phone running FieldPad.">
+      </article>
     </section>
 
-    <!-- Services Section -->
-    <section class="services section" id="services">
-        <div class="services-bg parallax" data-speed="0.3"></div>
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label slide-up">What We Do</span>
-                <h2 class="section-title slide-up">Our Services</h2>
-                <p class="section-description slide-up">
-                    Comprehensive digital solutions tailored to your unique business needs
-                </p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card slide-up">
-                    <div class="service-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-                            <line x1="12" y1="18" x2="12.01" y2="18"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Mobile Application Development</h3>
-                    <p class="service-description">
-                        Native and cross-platform mobile applications designed for iOS and Android.
-                        We create intuitive, high-performance apps that deliver exceptional user experiences
-                        and drive business growth.
-                    </p>
-                    <p class="service-description">Our <a class="service-example" href="https://techteleprompter.com/">Tech Teleprompter for Video</a> lets creators read a script while filming on iPhone.</p>
-                    <ul class="service-features">
-                        <li>iOS & Android Development</li>
-                        <li>Cross-Platform Solutions</li>
-                        <li>App Store Optimization</li>
-                        <li>Ongoing Maintenance & Support</li>
-                    </ul>
-                </div>
-                <div class="service-card slide-up">
-                    <div class="service-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                            <line x1="8" y1="21" x2="16" y2="21"/>
-                            <line x1="12" y1="17" x2="12" y2="21"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Enterprise Software Solutions</h3>
-                    <p class="service-description">
-                        Scalable, secure enterprise applications that streamline operations and enhance productivity.
-                        Our solutions integrate seamlessly with existing systems while preparing your business for future growth.
-                    </p>
-                    <ul class="service-features">
-                        <li>Custom Software Development</li>
-                        <li>System Integration</li>
-                        <li>Cloud Infrastructure</li>
-                        <li>Data Security & Compliance</li>
-                    </ul>
-                </div>
-                <div class="service-card slide-up">
-                    <div class="service-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
-                            <polyline points="2 17 12 22 22 17"/>
-                            <polyline points="2 12 12 17 22 12"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Strategic Technology Consulting</h3>
-                    <p class="service-description">
-                        Expert guidance on digital transformation, technology strategy, and innovation roadmaps.
-                        We help organizations leverage technology to achieve their business objectives and competitive advantage.
-                    </p>
-                    <ul class="service-features">
-                        <li>Digital Transformation</li>
-                        <li>Technology Assessment</li>
-                        <li>Innovation Strategy</li>
-                        <li>Process Optimization</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+    <section class="about" id="about">
+      <h2>Good software gives you time back.</h2>
+      <p class="lead">Tech Teleprompter saves you from memorizing lines. FieldPad saves a technician from an evening of paperwork. We look for chores like those and build the thing that takes them off your hands.</p>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-label slide-up">Get in Touch</span>
-                <h2 class="section-title slide-up">Contact Us</h2>
-                <p class="section-description slide-up">
-                    Ready to start your next project? We'd love to hear from you.
-                </p>
-            </div>
-            <div class="contact-info-centered slide-up">
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                            <polyline points="22,6 12,13 2,6"/>
-                        </svg>
-                    </div>
-                    <div class="contact-details">
-                        <h4>Email</h4>
-                        <a href="mailto:Contact@hugglerholdings.com">Contact@hugglerholdings.com</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                        </svg>
-                    </div>
-                    <div class="contact-details">
-                        <h4>Phone</h4>
-                        <a href="tel:+12148140249">+1 (214) 814-0249</a>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                            <circle cx="12" cy="10" r="3"/>
-                        </svg>
-                    </div>
-                    <div class="contact-details">
-                        <h4>Location</h4>
-                        <p>Dallas, Texas</p>
-                    </div>
-                </div>
-            </div>
+    <section class="services" id="services">
+      <h2>We build for other businesses too.</h2>
+      <div class="three">
+        <div>
+          <h3>Apps</h3>
+          <p>We design and build mobile apps, get them into the app stores, and keep them working.</p>
         </div>
+        <div>
+          <h3>Business software</h3>
+          <p>We make custom tools that connect to the systems you already use, run in the cloud, and stay secure.</p>
+        </div>
+        <div>
+          <h3>Advice</h3>
+          <p>We look at the software you run now and give you a plan for what to change.</p>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <a href="#home" class="logo footer-logo">
-                        <span class="logo-icon">H</span>
-                        <span class="logo-text">Huggler Holdings</span>
-                    </a>
-                    <p class="footer-description">
-                        Building cutting-edge digital solutions that empower businesses and consumers
-                        through innovation and technical excellence.
-                    </p>
-                </div>
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="https://techteleprompter.com/">Tech Teleprompter for Video</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#services">Mobile Development</a></li>
-                        <li><a href="#services">Enterprise Solutions</a></li>
-                        <li><a href="#services">Consulting</a></li>
-                    </ul>
-                </div>
-                <div class="footer-links">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-                        <li><a href="terms-of-service.html">Terms of Service</a></li>
-                        <li><a href="legal/index.html">App Legal Documents</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p class="copyright">&copy; 2026 Huggler Holdings LLC. All Rights Reserved.</p>
-                <div class="footer-contact">
-                    <a href="mailto:Contact@hugglerholdings.com">Contact@hugglerholdings.com</a>
-                    <span class="separator">|</span>
-                    <a href="tel:+12148140249">+1 (214) 814-0249</a>
-                </div>
-            </div>
-        </div>
-    </footer>
+    <section class="contact" id="contact">
+      <div class="words">
+        <h2>There’s room for one more.</h2>
+        <p>Tell us what you’d like built.</p>
+        <p class="reach">
+          <a href="mailto:Contact@hugglerholdings.com">Contact@<wbr>hugglerholdings.com</a>
+          <a href="tel:+12148140249">(214) 814-0249</a>
+        </p>
+      </div>
+      <img class="who" src="img/open-1200.webp" srcset="img/open-640.webp 640w, img/open-1200.webp 1200w" sizes="(min-width: 800px) 50vw, 100vw" width="1199" height="1001" loading="lazy" alt="The little man stands with his arms wide open.">
+    </section>
+  </main>
 
-    <!-- JavaScript -->
-    <script src="script.js"></script>
+  <footer class="foot">
+    <p>© 2026 Huggler Holdings LLC, Dallas, Texas</p>
+    <nav aria-label="Legal">
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Terms</a>
+      <a href="legal/index.html">App legal</a>
+    </nav>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
